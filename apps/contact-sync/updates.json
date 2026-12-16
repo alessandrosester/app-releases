@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "appId": "it.alessandrosester.contactphotosync",
+  "slug": "contact-sync",
+  "channel": "stable",
+  "enabled": false,
+  "release": null
+}

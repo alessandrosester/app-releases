@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "apps": [
+    {
+      "slug": "contact-sync",
+      "appId": "it.alessandrosester.contactphotosync",
+      "manifest": "apps/contact-sync/updates.json"
+    }
+  ]
+}
