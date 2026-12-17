@@ -5,12 +5,12 @@
   "channel": "stable",
   "enabled": true,
   "release": {
-    "version": "1.1.01",
-    "versionCode": 10101,
-    "minimumVersionCode": 10101,
-    "assetName": "ContactPhotoSync-1.1.01.apk",
-    "downloadUrl": "https://github.com/alessandrosester/app-releases/releases/download/contact-sync-v1.1.01/ContactPhotoSync-1.1.01.apk",
-    "sha256": "3314c8735cf457c52264ba04e72571922657fb8793b4e60719e93a6e1e2d6c04",
+    "version": "1.1.02",
+    "versionCode": 10102,
+    "minimumVersionCode": 10102,
+    "assetName": "ContactPhotoSync-1.1.02.apk",
+    "downloadUrl": "https://github.com/alessandrosester/app-releases/releases/download/contact-sync-v1.1.02/ContactPhotoSync-1.1.02.apk",
+    "sha256": "fe9fc47eba56268be5495ea668e2849cb2ac1c6012fe5e56f2ee522bbe6614a4",
     "sizeBytes": 206609951
   }
 }
