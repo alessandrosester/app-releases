@@ -7,6 +7,6 @@
 - Client must verify download origin, digest, size, package identity, version and signer; preserve recovery/access to data. Default no telemetry, no client tokens, no server backend. Do not invent installation counts from downloads.
 - Use least privilege for CI, restrict publishing to approved maintainers, no credential in source, mobile app or public metadata. Future projects adopt manifest contract by default where applicable, but no unrequested product code/visibility changes.
 
-## Skill Codex condivisa
+## Continuità tramite Codex
 
-- La skill portabile è `.agents/skills/completa-progetto/SKILL.md`: richiamala con `$completa-progetto` nell'obiettivo `/goal`, se supportato, per eseguire il backlog autorizzato. Leggi e mantieni i quattro registri alla radice (`AGENTS.md`, `GOALS.md`, `TASKS.md`, `CHANGELOG.md`); valgono sempre i gate e le istruzioni specifiche del progetto. Aggiornamenti solo documentali: nessun incremento software, build o deploy.
+- Mantieni i quattro registri alla radice (`AGENTS.md`, `GOALS.md`, `TASKS.md`, `CHANGELOG.md`). La skill personale Codex, se disponibile, è opzionale e non sostituisce le istruzioni del repository. In Cloud usa `/goal` con gli obiettivi e le attività approvate; rispettare sempre i gate del progetto. Nessun incremento software, build o deploy per modifiche solo documentali.
