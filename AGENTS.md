@@ -6,3 +6,7 @@
 - Stage a draft, then only publish after explicit approval and verify actual public asset digest/size. Commit the per-app manifest last, atomically, on main. Never change mandatory policy of other projects. Never reuse tags or replace existing approved APK assets. No automatic publication of debug, diagnostic, private or unqualified APKs. Do not publish a release or enable a manifest solely because a build passed.
 - Client must verify download origin, digest, size, package identity, version and signer; preserve recovery/access to data. Default no telemetry, no client tokens, no server backend. Do not invent installation counts from downloads.
 - Use least privilege for CI, restrict publishing to approved maintainers, no credential in source, mobile app or public metadata. Future projects adopt manifest contract by default where applicable, but no unrequested product code/visibility changes.
+
+## Skill Codex condivisa
+
+- La skill portabile è `.agents/skills/completa-progetto/SKILL.md`: richiamala con `$completa-progetto` nell'obiettivo `/goal`, se supportato, per eseguire il backlog autorizzato. Leggi e mantieni i quattro registri alla radice (`AGENTS.md`, `GOALS.md`, `TASKS.md`, `CHANGELOG.md`); valgono sempre i gate e le istruzioni specifiche del progetto. Aggiornamenti solo documentali: nessun incremento software, build o deploy.
